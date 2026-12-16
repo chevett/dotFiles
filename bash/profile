@@ -2,6 +2,7 @@
 
 HISTSIZE=10000
 export EDITOR='vim'
+export PGTZ='America/New_York'  # libpq clients (psql -c, pgcli, pg_dump) use local time
 
 PRIVATE_MODULE=~/code/dotFiles/private/
 
